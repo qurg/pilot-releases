@@ -27,4 +27,14 @@ Pilot 是在电脑上跑的 AI 工作助理：能执行命令、读写本机文�
 
 升级：下载新版替换「应用程序」里的 Pilot.app，对话和设置在 `~/Library/Application Support/Pilot/`，不会丢。
 
-这里只放安装包，不含源码。
+## 顺带：让 Codex 也用 Router
+
+装了 OpenAI 的 Codex（命令行或桌面版）的话，一条命令就能让它也走 Router（Mac / Linux）：
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/qurg/pilot-releases/main/codex-router/setup.sh | bash -s -- -k sk-你的令牌
+```
+
+说明见 [codex-router](codex-router/README.md)。
+
+这里只放安装包和这个配置脚本，不含 Pilot 源码。
